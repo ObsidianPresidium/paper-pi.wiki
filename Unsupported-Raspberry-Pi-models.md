@@ -20,7 +20,9 @@ The script itself should not require extra tweaking besides this to run on a low
 
 ## Stable solution: Running off a swap file
 
-You can also choose to run off a swap file. This is basically pretending a part of your SD-card is RAM, and using it as such. RAM is good for a lot of random I/O reads and writes, however, flash cards and Raspberry Pis in general are not great at this. As a result, this will probably be quite slow, and if you want to use this, I recommend having an A1 or A2 rated microSD card as bootdisk. I would also recommend to keep memory allocation at a minimum (512MB for 1-5 players, 1GB for anything above), to force the Minecraft server to flush memory often and be conservative with memory activity. You can find lots of guides on the internet for how to increase the swapfile, and here is an example of how you would create a 512MB swapfile.
+You can also choose to run off a swap file. This is basically pretending a part of your SD-card is RAM, and using it as such. RAM is good for a lot of random I/O reads and writes, however, flash cards and Raspberry Pis in general are not great at this. As a result, this will probably be quite slow, and if you want to use this, I recommend having an A1 or A2 rated microSD card as bootdisk.
+
+I would recommend you keep memory allocation at a minimum (512MB for 1-5 players, 1GB for anything above) in order to force the Minecraft server to flush memory often and be conservative with memory activity. You can find lots of guides on the internet for how to increase the swapfile, and here is an example of how you would create a 512MB swapfile.
 
 1. Disable the active swapfile.
 2. Edit the swapfile configuration. Change the line beginning with `CONF_SWAPSIZE` to `CONF_SWAPSIZE=512`.
